@@ -66,10 +66,11 @@ ROM: 1.1TB (2x500GB, 128GB)
 <H1 align="center">-==[ Profile ]==-</H1>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com">
-  <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com">
-  <img alt="minesweeper contribution graph" src="https://githubusercontent.com">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com">
+  <img alt="minesweeper contribution graph" src="https://github.com">
 </picture>
+
 
 <p align="center">
   <a href="https://discord.gg/QVYtB46v3p" target="_blank">
