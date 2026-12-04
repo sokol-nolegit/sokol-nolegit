@@ -39,7 +39,29 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" height="40" alt="pycharm logo"  />
 </div>
 
-###
+
+
+<H1 align="center">-==[ PC stats ]==-</H1>
+	
+<div align="center">
+<table>
+<tr>
+<td valign="middle">
+
+```json
+CPU: Intel Xeon E5-2666
+GPU: GTX 1080 TI (11gb)
+RAM: 3x8 (24)GB 3200Mhz
+ROM: 1.1TB (2x500GB, 128GB)
+```
+
+</td>
+<td valign="middle">
+  <img src="./cat.gif" alt="котек" width="200" height="200">
+</td>
+</tr>
+</table>
+</div>
 
 <H1 align="center">-==[ Profile ]==-</H1>
 
@@ -47,43 +69,12 @@
  	<a href="#"><img alt="Guthib stuts" src="https://github-readme-streak-stats.herokuapp.com?user=sokol-nolegit&theme=gotham&border_radius=6"></a>
 </p>
 
-<H2 align="center">-==[ PC stats ]==-</H2>
-
-
-	
-<div align="center">
-<table>
-<tr>
-<td>
-
-```diff
-+ CPU: Intel Xeon E5-2666
-+ GPU: GTX 1080 TI (11gb)
-+ RAM: 3x8 (24)GB 3200Mhz
-+ ROM: 1.1TB (2x500GB, 128GB)
-```
-
-</td>
-</tr>
-</table>
-</div>
-
-
-
-
-<div align="center">
-<img src="./cat.gif" alt="котек" width="200" heigth="200">
-
----
-
 <p align="center">
   <a href="https://discord.gg/QVYtB46v3p" target="_blank">
     <img alt="My Server" src="https://img.shields.io/badge/My_Server-white?style=for-the-badge&logo=discord&logoColor=white&logoSize=64&label=%20&labelColor=5c32a8&color=242323&link=https%3A%2F%2Fdiscord.gg%2FMEBkvJbe4P"></a>
   <a href="https://boosty.to/sokolnolegut" target="_blank">
     <img alt="My Boosty" src="https://img.shields.io/badge/My_Boosty-white?style=for-the-badge&logo=boosty&logoColor=white&logoSize=64&label=%20&labelColor=ed7315&color=242323&link=https%3A%2F%2Fboosty.to%2Fnionim"></a>
   </p>
-
----
 
 <p align="center">
 	<a href="https://github.com/sokol-nolegit?tab=repositories">
