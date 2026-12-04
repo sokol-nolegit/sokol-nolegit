@@ -71,6 +71,6 @@ ROM: 1.1TB (2x500GB, 128GB)
 ---
 
 <p align="center">
-	<a href="https://git.io/typing-svg">
+	<a href="https://github.com/sokol-nolegit?tab=repositories">
     <img src="https://readme-typing-svg.demolab.com?font=&size=24&duration=2000&pause=125&color=8633F7&center=true&width=435&lines=Night+Republic;it's+end+of+this+page" alt="Typing SVG" /></a>
 </p>
