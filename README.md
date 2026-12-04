@@ -41,16 +41,6 @@
 
 ###
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=arch" height="40" alt="Arch logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=windows" height="40" alt="windows logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=gmail" height="40" alt=" logo"  />
-</div>
-
-###
-
 <H1 align="center">-==[ Profile ]==-</H1>
 
 <p align="center">
