@@ -45,13 +45,9 @@
   <img src="https://skillicons.dev/icons?i=arch" height="40" alt="Arch logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=windows" height="40" alt="windows logo"  />
-</div>
-
-###
-
-<div align="center">
-<img width="12" />
+  <img width="12" />
   <img src="https://skillicons.dev/icons?i=gmail" height="40" alt=" logo"  />
+</div>
 
 ###
 
