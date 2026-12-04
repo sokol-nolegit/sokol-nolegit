@@ -47,9 +47,6 @@
  	<a href="#"><img alt="Guthib stuts" src="https://github-readme-streak-stats.herokuapp.com?user=sokol-nolegit&theme=gotham&border_radius=6"></a>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=sokol-nolegit&theme=bear&show_icons=true&hide_border=true&count_private=true&locale=ru">
-</p>
 <H2 align="center">-==[ PC stats ]==-</H2>
 
 ```json 
