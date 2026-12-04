@@ -71,20 +71,19 @@ ROM: 1.1TB (2x500GB, 128GB)
   <img alt="minesweeper contribution graph" src="../../blob/output/minesweeper-contribution-graph.svg?raw=true">
 </picture>
 
-<p align="right">
-	<h4>Если хотите сами поиграть в сапёра - тыкайте кнопочку</h4>
-  <a href="[Сапёр](https://sokol-nolegit.github.io/minesweeper/)">
-    <img src="https://shields.io💣_PLAY_MINESWEEPER-2ea043?style=for-the-badge" alt="Play Minesweeper">
+<p align="center">
+  <a href="https://sokol-nolegit.github.io/minesweeper/">
+    <kbd>💣 PLAY MINESWEEPER</kbd>
   </a>
 </p>
-
-
+	
 <p align="center">
   <a href="https://discord.gg/QVYtB46v3p" target="_blank">
     <img alt="My Server" src="https://img.shields.io/badge/My_Server-white?style=for-the-badge&logo=discord&logoColor=white&logoSize=64&label=%20&labelColor=5c32a8&color=242323&link=https%3A%2F%2Fdiscord.gg%2FMEBkvJbe4P"></a>
   <a href="https://boosty.to/sokolnolegut" target="_blank">
     <img alt="My Boosty" src="https://img.shields.io/badge/My_Boosty-white?style=for-the-badge&logo=boosty&logoColor=white&logoSize=64&label=%20&labelColor=ed7315&color=242323&link=https%3A%2F%2Fboosty.to%2Fnionim"></a>
-  </p>
+  
+  
 
 <p align="center">
 	<a href="https://github.com/sokol-nolegit?tab=repositories">
