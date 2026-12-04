@@ -65,9 +65,11 @@ ROM: 1.1TB (2x500GB, 128GB)
 
 <H1 align="center">-==[ Profile ]==-</H1>
 
-<p align="center">
- 	<a href="#"><img alt="Guthib stuts" src="https://github-readme-streak-stats.herokuapp.com?user=sokol-nolegit&theme=gotham&border_radius=6"></a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com">
+  <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com">
+  <img alt="minesweeper contribution graph" src="https://githubusercontent.com">
+</picture>
 
 <p align="center">
   <a href="https://discord.gg/QVYtB46v3p" target="_blank">
