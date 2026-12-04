@@ -66,10 +66,11 @@ ROM: 1.1TB (2x500GB, 128GB)
 <H1 align="center">-==[ Profile ]==-</H1>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com">
-  <img alt="minesweeper contribution graph" src="https://github.com">
+  <source media="(prefers-color-scheme: dark)" srcset="../../blob/output/minesweeper-contribution-graph-dark.svg?raw=true">
+  <source media="(prefers-color-scheme: light)" srcset="../../blob/output/minesweeper-contribution-graph.svg?raw=true">
+  <img alt="minesweeper contribution graph" src="../../blob/output/minesweeper-contribution-graph.svg?raw=true">
 </picture>
+
 
 
 <p align="center">
