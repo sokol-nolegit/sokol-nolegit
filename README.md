@@ -71,6 +71,12 @@ ROM: 1.1TB (2x500GB, 128GB)
   <img alt="minesweeper contribution graph" src="../../blob/output/minesweeper-contribution-graph.svg?raw=true">
 </picture>
 
+<p align="right">
+	<h4>Если хотите сами поиграть в сапёра - тыкайте кнопочку</h4>
+  <a href="[Сапёр](https://sokol-nolegit.github.io/minesweeper/)">
+    <img src="https://shields.io💣_PLAY_MINESWEEPER-2ea043?style=for-the-badge" alt="Play Minesweeper">
+  </a>
+</p>
 
 
 <p align="center">
