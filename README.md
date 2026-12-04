@@ -49,12 +49,28 @@
 
 <H2 align="center">-==[ PC stats ]==-</H2>
 
-```json 
-CPU: Intel Xeon E5-2666
-GPU: GTX 1080 TI (11gb)
-RAM: 3x8 (24)GB 3200Mhz
-ROM: 1.1TB (2x500GB, 128GB)
+
+	
+<div align="center">
+<table>
+<tr>
+<td>
+
+```diff
++ CPU: Intel Xeon E5-2666
++ GPU: GTX 1080 TI (11gb)
++ RAM: 3x8 (24)GB 3200Mhz
++ ROM: 1.1TB (2x500GB, 128GB)
 ```
+
+</td>
+</tr>
+</table>
+</div>
+
+
+
+
 <div align="center">
 <img src="./cat.gif" alt="котек" width="200" heigth="200">
 
