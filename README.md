@@ -59,6 +59,8 @@ RAM: 3x8 (24)GB 3200Mhz
 ROM: 1.1TB (2x500GB, 128GB)
 ```
 
+<img src="./cat.gif" alt="котек" width="400">
+
 ---
 
 <p align="center">
