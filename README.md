@@ -75,8 +75,11 @@ ROM: 1.1TB (2x500GB, 128GB)
   <a href="https://sokol-nolegit.github.io/minesweeper/">
     <kbd>💣 PLAY MINESWEEPER</kbd>
   </a>
+	<a href="https://sokol-nolegit.github.io/galaga/">
+		<kbd>🚀 PLAY GALAGA</kbd>
+  </a>
 </p>
-	
+
 <p align="center">
   <a href="https://discord.gg/QVYtB46v3p" target="_blank">
     <img alt="My Server" src="https://img.shields.io/badge/My_Server-white?style=for-the-badge&logo=discord&logoColor=white&logoSize=64&label=%20&labelColor=5c32a8&color=242323&link=https%3A%2F%2Fdiscord.gg%2FMEBkvJbe4P"></a>
