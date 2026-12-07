@@ -1,4 +1,4 @@
-name: generate minesweeper animation
+name: generate galaga animation
 
 on:
   schedule:
@@ -20,7 +20,7 @@ jobs:
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
-          games: 'minesweeper'
+          games: 'minesweeper,galaga'
           hide_month_labels: 'false'
 
       - name: push SVGs to the output branch
