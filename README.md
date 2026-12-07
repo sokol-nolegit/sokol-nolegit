@@ -57,7 +57,7 @@ ROM: 1.1TB (2x500GB, 128GB)
 
 </td>
 <td valign="middle">
-  <img src="./cat.gif" alt="котек" width="200" height="200">
+  <img src="./cat.gif" alt="котек" width="300" height="200">
 </td>
 </tr>
 </table>
