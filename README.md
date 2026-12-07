@@ -66,9 +66,9 @@ ROM: 1.1TB (2x500GB, 128GB)
 <H1 align="center">-==[ Profile ]==-</H1>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../../blob/output/galaga-contribution-graph-dark.svg?raw=true">
-  <source media="(prefers-color-scheme: light)" srcset="../../blob/output/galaga-contribution-graph.svg?raw=true">
-  <img alt="galaga contribution graph" src="../../blob/output/galaga-contribution-graph.svg?raw=true">
+  <source media="(prefers-color-scheme: dark)" srcset="../../blob/output/pacman-contribution-graph-dark.svg?raw=true">
+  <source media="(prefers-color-scheme: light)" srcset="../../blob/output/pacman-contribution-graph.svg?raw=true">
+  <img alt="pacman contribution graph" src="../../blob/output/pacman-contribution-graph.svg?raw=true">
 </picture>
 
 <p align="center">
